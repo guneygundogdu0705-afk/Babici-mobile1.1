@@ -1,0 +1,8 @@
+{
+  "appId": "com.babaci.mobile",
+  "appName": "Babaci Mobile",
+  "webDir": ".",
+  "android": {
+    "allowMixedContent": true
+  }
+}
